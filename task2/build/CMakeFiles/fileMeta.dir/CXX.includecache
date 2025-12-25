@@ -1,0 +1,42 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+../include/fileMeta.h
+string
+-
+sys/stat.h
+-
+
+/home/cluster/YP/LinuxCourse/task2/src/fileMeta.cc
+iostream
+-
+sys/stat.h
+-
+sys/types.h
+-
+pwd.h
+-
+grp.h
+-
+dirent.h
+-
+vector
+-
+iomanip
+-
+ctime
+-
+unistd.h
+-
+
+/home/cluster/YP/LinuxCourse/task2/src/main.cc
+fileMeta.h
+-
+iostream
+-
+

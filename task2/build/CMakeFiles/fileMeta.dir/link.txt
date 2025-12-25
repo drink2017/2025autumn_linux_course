@@ -1,0 +1,1 @@
+/usr/bin/c++     CMakeFiles/fileMeta.dir/src/main.cc.o CMakeFiles/fileMeta.dir/src/fileMeta.cc.o  -o fileMeta 

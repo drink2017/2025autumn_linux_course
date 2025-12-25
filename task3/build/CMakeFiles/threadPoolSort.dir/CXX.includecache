@@ -1,0 +1,40 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/home/cluster/YP/LinuxCourse/task3/threadPoolSort.cc
+iostream
+-
+vector
+-
+thread
+-
+mutex
+-
+condition_variable
+-
+queue
+-
+future
+-
+algorithm
+-
+fstream
+-
+memory
+-
+filesystem
+-
+string
+-
+sstream
+-
+cstdint
+-
+random
+-
+
